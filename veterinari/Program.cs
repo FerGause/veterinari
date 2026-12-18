@@ -2,7 +2,6 @@
 Veterinari.MostrarResumEmpresa();
 //Crear objectes veterinari
 Console.WriteLine();
-
 Veterinari v1a = new("Miquel Álvarez", 1001, "Medicina general", 1, 2200, true, Torn.Mati);
 Veterinari v4a = new("Mario Pardo", 1002, "Dermatologia", 4, 2500, true, Torn.Tarda);
 Veterinari v5a = new("Angelina Silva", 1003, "Cirugia", 5, 2800, true, Torn.Vespre);
@@ -16,14 +15,12 @@ v8a.SetEnActiu(true);
 v2a.SetEspecialitat("Neurologia");
 v12a.SetSalariBase(v12a.GetSalariBase() + 100);
 v11a.SetTornAssignat(Torn.Tarda);
-
 Console.WriteLine($"Categoria inicial de {v1a.GetNom()}: {v1a.GetCategoria()}");
 while (v1a.GetCategoria() == CategoriaProfessional.Junior)
 {
     v1a.AfegirAnyExperiencia();
 }
 Console.WriteLine($"Categoria després d'afegir experiència: {v1a.GetCategoria()}");
-
 Console.WriteLine($"Categoria inicial de {v5a.GetNom()}: {v5a.GetCategoria()}");
 while (v5a.GetCategoria() != CategoriaProfessional.Senior)
 {
@@ -49,7 +46,6 @@ foreach (Veterinari veterinari in veterinaris)
     veterinari.MostrarInformacio();
     Console.WriteLine();
 }
-
 Console.WriteLine("Resum final de la clínica:");
 Veterinari.MostrarResumEmpresa();
 //enums

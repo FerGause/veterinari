@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/porto/Documentos/veterinari/veterinari.csproj": {}
+    "C:\\Users\\convidat\\Documents\\veterinari-oop\\veterinari\\veterinari.csproj": {}
   },
   "projects": {
-    "/home/porto/Documentos/veterinari/veterinari.csproj": {
+    "C:\\Users\\convidat\\Documents\\veterinari-oop\\veterinari\\veterinari.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/porto/Documentos/veterinari/veterinari.csproj",
+        "projectUniqueName": "C:\\Users\\convidat\\Documents\\veterinari-oop\\veterinari\\veterinari.csproj",
         "projectName": "veterinari",
-        "projectPath": "/home/porto/Documentos/veterinari/veterinari.csproj",
-        "packagesPath": "/home/porto/.nuget/packages/",
-        "outputPath": "/home/porto/Documentos/veterinari/obj/",
+        "projectPath": "C:\\Users\\convidat\\Documents\\veterinari-oop\\veterinari\\veterinari.csproj",
+        "packagesPath": "C:\\Users\\convidat\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\convidat\\Documents\\veterinari-oop\\veterinari\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/porto/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\convidat\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
