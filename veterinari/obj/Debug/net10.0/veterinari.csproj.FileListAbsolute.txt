@@ -1,0 +1,14 @@
+/home/porto/Documentos/veterinari/bin/Debug/net10.0/veterinari.deps.json
+/home/porto/Documentos/veterinari/bin/Debug/net10.0/veterinari.dll
+/home/porto/Documentos/veterinari/bin/Debug/net10.0/veterinari.pdb
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/veterinari.GeneratedMSBuildEditorConfig.editorconfig
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/veterinari.AssemblyInfoInputs.cache
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/veterinari.AssemblyInfo.cs
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/veterinari.csproj.CoreCompileInputs.cache
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/veterinari.dll
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/refint/veterinari.dll
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/veterinari.pdb
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/ref/veterinari.dll
+/home/porto/Documentos/veterinari/bin/Debug/net10.0/veterinari
+/home/porto/Documentos/veterinari/bin/Debug/net10.0/veterinari.runtimeconfig.json
+/home/porto/Documentos/veterinari/obj/Debug/net10.0/veterinari.genruntimeconfig.cache
